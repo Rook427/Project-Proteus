@@ -1229,15 +1229,15 @@ return {
 			HeroList = {"Batch_Meniscus", "Agamar_Mephitis"},
 			UnlockList = {
 				-- Space 
-				"Gamma_ATR_6_Group", "IPV1", "Lancer_Frigate_Prototype", "Active_Frigate", "Quasar", "Vigil",
-				"Pursuit_Light_Cruiser", "Immobilizer_418", "Neutron_Star_Tender", "Vindicator_Carrier", "Acclamator_I_Carrier", "Victory_II_Carrier", "Victory_I_Fleet_Star_Destroyer",
-				"Imperial_I_Star_Destroyer", "Secutor_Star_Destroyer", "Acclamator_Battleship", "Imperial_II_Star_Destroyer_Ion",
+				"Gamma_ATR_6_Group", "IPV1", "Lancer_Frigate_Prototype", "Active_Frigate", "Quasar", "Strike_Interdictor",
+				"Pursuit_Light_Cruiser", "Rep_DHC", "Vindicator_Carrier", "Acclamator_I_Carrier", "Victory_II_Carrier", "Victory_I_Star_Destroyer",
+				"Imperial_I_Star_Destroyer", "Secutor_Star_Destroyer", "Acclamator_Battleship",
 				"Altor_Carrier", "Executor_Star_Dreadnought",
 				-- Ground
 				"Imperial_Navy_Trooper_Company", "64_Y_Swift_Repulsorlift_Sled_Company",
-				"RTT_Company", "PX10_Company", "INT4_Company",
-				"Imperial_UT_AA_Company","1M_Tank_Company", "Imperial_Missile_Artillery_Company", "Imperial_Modified_LAAT_Company",
-				"Heavy_Recovery_Vehicle_Company", "Imperial_A5_Juggernaut_Company",
+				"PX10_Company", "INT4_Company",
+				"Imperial_UT_AA_Company", "Imperial_Missile_Artillery_Company", "Imperial_Modified_LAAT_Company",
+				"Imperial_A5_Juggernaut_Company",
 				-- Research
 				"Dummy_Research_Batch_Fighters", "Dummy_Research_Batch_Infantry", "Dummy_Research_Batch_Vehicles", "Dummy_Research_Batch_Ships",
 			},

@@ -757,6 +757,18 @@ return {
 						text_requirement = "",
 						order = 32,
 					},
+
+					["NEBULON_B2"] = {
+						locked = true,
+						gc_locked = false,
+						amount = 0,
+						chance = 75,
+						perception_modifier = nil,
+						association = nil,
+						readable_name =  "Nebulon B2",
+						text_requirement = "[ Requires Recruitment Of Zaarin Remnants Group ]",
+						order = 33,
+					},					
 					
 					["VIGIL"] = {
 						locked = false,
@@ -767,7 +779,7 @@ return {
 						association = nil,
 						readable_name =  "Vigil Corvette",
 						text_requirement = "",
-						order = 33,
+						order = 34,
 					},
 					
 					["RAIDER_II_CORVETTE"] = {
@@ -779,7 +791,7 @@ return {
 						association = nil,
 						readable_name =  "Raider-II Corvette",
 						text_requirement = "",
-						order = 34,
+						order = 35,
 					},
 					
 					["IMPERIAL_A5_JUGGERNAUT_COMPANY"] = {
@@ -791,7 +803,7 @@ return {
 						association = nil,
 						readable_name =  "A5 Juggernaut",
 						text_requirement = "",
-						order = 35,
+						order = 36,
 					},
 					
 					["IMPERIAL_A5RX_COMPANY"] = {
@@ -803,7 +815,7 @@ return {
 						association = nil,
 						readable_name =  "A5RX Juggernaut",
 						text_requirement = "",
-						order = 36,
+						order = 37,
 					},
 					
 					["A9_FLOATING_FORTRESS_COMPANY"] = {
@@ -815,7 +827,7 @@ return {
 						association = nil,
 						readable_name =  "A9 Floating Fortress",
 						text_requirement = "",
-						order = 37,
+						order = 38,
 					},
 				
 					["C10_SIEGE_TOWER_COMPANY"] = {
@@ -827,7 +839,7 @@ return {
 						association = nil,
 						readable_name =  "C10 Siege Tower",
 						text_requirement = "",
-						order = 38,
+						order = 39,
 					},
 					
 					["IMPERIAL_AT_AP_WALKER_COMPANY"] = {
@@ -839,7 +851,7 @@ return {
 						association = nil,
 						readable_name =  "AT-AP",
 						text_requirement = "",
-						order = 39,
+						order = 40,
 					},
 										
 					["IMPERIAL_MODIFIED_LAAT_COMPANY"] = {
@@ -851,7 +863,7 @@ return {
 						association = nil,
 						readable_name =  "Imperial Modified LAAT",
 						text_requirement = "",
-						order = 40,
+						order = 41,
 					},
 										
 					["INT4_COMPANY"] = {
@@ -863,7 +875,7 @@ return {
 						association = nil,
 						readable_name =  "INT4 Interceptor",
 						text_requirement = "",
-						order = 41,
+						order = 42,
 					},
 					
 					["IMPERIAL_UT_AA_COMPANY"] = {
@@ -875,7 +887,7 @@ return {
 						association = nil,
 						readable_name =  "UT-AA",
 						text_requirement = "",
-						order = 42,
+						order = 43,
 					},
 					
 					["SPMAT_COMPANY"] = {
@@ -887,7 +899,7 @@ return {
 						association = nil,
 						readable_name =  "SPMA-T Walker",
 						text_requirement = "",
-						order = 43,
+						order = 44,
 					},
 					
 					["IMPERIAL_TX130S_COMPANY"] = {
@@ -899,7 +911,7 @@ return {
 						association = nil,
 						readable_name =  "TX130S Sabretank",
 						text_requirement = "",
-						order = 44,
+						order = 45,
 					},
 					
 					["1H_TANK_COMPANY"] = {
@@ -911,7 +923,7 @@ return {
 						association = nil,
 						readable_name =  "1H Repulsortank",
 						text_requirement = "",
-						order = 45,
+						order = 46,
 					},
 					
 									
@@ -924,7 +936,7 @@ return {
 						association = nil,
 						readable_name =  "AT-MP",
 						text_requirement = "",
-						order = 46,				
+						order = 47,				
 					},
 				},
 			},

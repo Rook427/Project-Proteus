@@ -33,10 +33,11 @@ function GovernmentProteus:new(gc, GovEmpire, ShipMarket)
     self.gamble_table = require("GambleLibrary")
     self.market_updates = {
         ["DUMMY_RECRUIT_GROUP_DELURIN"] = "DRAGON",
+        ["DUMMY_RECRUIT_GROUP_ZAARIN_REMNANTS"] = "ZAARIN",		
         ["DUMMY_RECRUIT_GROUP_WESSEX"] = "WESSEX",
     }
 
-    self.proteus_markets = {"KUAT"}
+	self.proteus_markets = {["KUAT"] = true}
     self.market_adjustments = require("ShipMarketAdjustmentsLibrary")
 
     -- Project Proteus specific hero SSDs
@@ -75,6 +76,7 @@ function GovernmentProteus:new(gc, GovEmpire, ShipMarket)
     crossplot:subscribe("NIVERS_SSD_CHOICE_OPTION", self.Nivers_SSD_Choice, self)
     crossplot:subscribe("ISECTOR_SWAP_CHOICE_OPTION", self.ISector_Swap_Choice, self)--Note for Supernova
     crossplot:subscribe("RANDOMROSTERTABLE", self.Initiate_Randomizer, self)
+    crossplot:subscribe("BATCH_INFANTRY_RESEARCH_CHOICE_OPTION", self.Batch_Infantry_Choice, self)	
 end
 
 function GovernmentProteus:update()
@@ -143,8 +145,10 @@ function GovernmentProteus:on_production_finished(planet, object_type_name)
         GenericPopup("DASTA_FIGHTER_CHOICE", {"IMPERIAL", "REBEL"}, "DASTA_FIGHTER_CHOICE_OPTION")
 	elseif object_type_name == "DUMMY_RESEARCH_ISECTOR_SWAP_1_DUMMY" then--Note for Supernova
         GenericPopup("ISECTOR_SWAP_1_CHOICE", {"ACCLAMATOR_ASSAULT", "ACCLAMATOR_II"}, "ISECTOR_SWAP_CHOICE_OPTION")--keep last variable the same so it calls the same funciton for each research dummy, add elseifs for added choices
-     end
-end
+	elseif object_type_name == "DUMMY_RESEARCH_BATCH_INFANTRY" then
+			GenericPopup("BATCH_INFANTRY_RESEARCH_CHOICE", {"OPTION_ONE", "OPTION_TWO"}, "BATCH_INFANTRY_RESEARCH_CHOICE_OPTION")
+		end
+	end
 
 ---Project Proteus specific hero respawn, just like WarlordRespawn
 ---@param hero_name string Assumes all CAPS
@@ -228,16 +232,37 @@ function GovernmentProteus:gamble_manager(unit_type)
 end
 
 ---@param choice string Assumes all CAPS
-function GovernmentProteus:ISector_Swap_Choice(choice)--Note for Supernova
-	--Logger:trace("entering GovernmentProteus:ISector_Swap_Choice")
-	if choice == "ISECTOR_SWAP_1_CHOICE_ACCLAMATOR_ASSAULT" then
-		self.PlayerImperial_Proteus.Lock_Tech(Find_Object_Type("Acclamator_Patrol_Refit"))--lock base roster unit
-		self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Acclamator_I_Assault"))--unlock chosen replacement
-	elseif choice == "ISECTOR_SWAP_1_CHOICE_ACCLAMATOR_II" then
-		self.PlayerImperial_Proteus.Lock_Tech(Find_Object_Type("Acclamator_Patrol_Refit"))
-		self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Acclamator_II"))
+	function GovernmentProteus:ISector_Swap_Choice(choice)--Note for Supernova
+		--Logger:trace("entering GovernmentProteus:ISector_Swap_Choice")
+		if choice == "ISECTOR_SWAP_1_CHOICE_ACCLAMATOR_ASSAULT" then
+			self.PlayerImperial_Proteus.Lock_Tech(Find_Object_Type("Acclamator_Patrol_Refit"))--lock base roster unit
+			self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Acclamator_I_Assault"))--unlock chosen replacement
+		elseif choice == "ISECTOR_SWAP_1_CHOICE_ACCLAMATOR_II" then
+			self.PlayerImperial_Proteus.Lock_Tech(Find_Object_Type("Acclamator_Patrol_Refit"))
+			self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Acclamator_II"))
+		end
 	end
-end
+
+	function GovernmentProteus:Batch_Infantry_Choice(choice)
+
+		if choice == "BATCH_INFANTRY_RESEARCH_CHOICE_OPTION_ONE" then
+
+			-- Naval Infantry Alignment
+			self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Navy_Commando_Company"))
+			self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Imperial_Fleet_Commando_Company"))
+        	self.PlayerImperial_Proteus.Lock_Tech(Find_Object_Type("Imperial_Navy_Trooper_Company"))			
+
+			GlobalValue.Set("PROTEUS_FIELD_BASE_PAD", "Field_Base_Pad_Batch_Research")
+
+		elseif choice == "BATCH_INFANTRY_RESEARCH_CHOICE_OPTION_TWO" then
+
+			-- Army Infantry Alignment
+			self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Army_Special_Missions_Company"))
+			self.PlayerImperial_Proteus.Unlock_Tech(Find_Object_Type("Imperial_Army_Commando_Company"))
+        	self.PlayerImperial_Proteus.Lock_Tech(Find_Object_Type("Imperial_Navy_Trooper_Company"))	
+
+		end
+	end
 
 ---@param choice string Assumes all CAPS
 function GovernmentProteus:Nivers_SSD_Choice(choice)

@@ -18,6 +18,14 @@ return {
 				{"IMPERIAL_PROTEUS", "SHIP_MARKET", "DRAGON_HEAVY_CRUISER", ""},
 			},
 		},
+		["ZAARIN"] = {
+			lock_lists = {
+				{"IMPERIAL_PROTEUS", "SHIP_MARKET", "NEBULON_B2", false},
+			},
+			requirement_lists = {
+				{"IMPERIAL_PROTEUS", "SHIP_MARKET", "NEBULON_B2", ""},
+			},
+		},
 		["WESSEX"] = {
 			adjustment_lists = {
 				{"IMPERIAL_PROTEUS", "SHIP_MARKET", "EXECUTOR_STAR_DREADNOUGHT", 30, true},
