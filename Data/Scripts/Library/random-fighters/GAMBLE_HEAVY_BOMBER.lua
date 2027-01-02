@@ -24,4 +24,13 @@ return {
             Min_Year = 1, Max_Year = 20, Research = nil
         },
     },
+    ["DASTA"] = {
+        ["TIE_BOMBER_SQUADRON"] = {Min_Year = 1, Max_Year = 100, Research = nil},
+        ["TIE_GT_BOMBER_SQUADRON"] = {Min_Year = 1, Max_Year = 100, Research = nil},
+        ["TIE_OPPRESSOR_SQUADRON"] = {Min_Year = 1, Max_Year = 100, Research = nil},
+        ["SHIELDED_TIE_BOMBER_SQUADRON"] = {Min_Year = 1, Max_Year = 100, Research = nil},
+        ["TIE_LIGHT_BOMBER_SQUADRON"] = {Min_Year = 1, Max_Year = 100, Research = nil},
+        ["TIE_AVENGER_BOMBER_SQUADRON"] = {Min_Year = 1, Max_Year = 100, Research = nil},
+        ["SCIMITAR_SQUADRON"] = {Min_Year = 1, Max_Year = 100, Research = nil},
+    },
 }

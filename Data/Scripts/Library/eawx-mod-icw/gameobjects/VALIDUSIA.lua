@@ -16,11 +16,13 @@ return {
 			SELLASAS = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 			TIERFON = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
 			BALMORRA = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
+			DASTA = {Initial = 1, Reserve = 1, TechLevel = GreaterOrEqualTo(99)},
 		},
 		["LIGHT_FIGHTERBOMBER_DOUBLE"] = {
 			SELLASAS = {Initial = 1, Reserve = 5},
 			TIERFON = {Initial = 1, Reserve = 5},
 			BALMORRA = {Initial = 1, Reserve = 5},
+			DASTA = {Initial = 1, Reserve = 5},
 		},
 		["SHIELDED_TIE_INTERCEPTOR_SQUADRON_DOUBLE"] = {
 			ERIADU_AUTHORITY = {Initial = 1, Reserve = 5, ResearchType = "EATIEShields"}
@@ -68,13 +70,13 @@ return {
 			SELLASAS = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 			RENDILI = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 			TIERFON = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
-		--	DASTA = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
+			DASTA = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 			BALMORRA = {Initial = 1, Reserve = 5, TechLevel = GreaterOrEqualTo(99)},
 		},
 		["HEAVY_BOMBER_DOUBLE"] = {
 			NIVERS = {Initial = 1, Reserve = 5},
 			RENDILI = {Initial = 1, Reserve = 5},
-		--	DASTA = {Initial = 1, Reserve = 5},--Need to give random bomber pool in this slot
+			DASTA = {Initial = 1, Reserve = 5},--Random Bomber
 		},
 		["BOMBER2_DOUBLE"] = {
 			SELLASAS = {Initial = 1, Reserve = 5},

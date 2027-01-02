@@ -76,7 +76,7 @@ return {
 			ZSINJ_REMNANTS = {"NEUTRON_STAR", 1},
 			--Project Proteus
 			ANAXES = {"IMPERIAL_DHC", 1},
-			ALLIED_TION = {"DHC_GUNBOAT", 1},--Based on Dev Doc
+			ALLIED_TION = {"NEUTRON_STAR_MERCENARY", 1},
 			BALMORRA = {"NEUTRON_STAR_MERCENARY", 1},
 			BATCH = {"PURSUIT_LIGHT_CRUISER", 1},																
 			BRANDEI = {"CLASS_C_FRIGATE", 1},

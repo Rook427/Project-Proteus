@@ -27,4 +27,23 @@ return {
             Min_Year = 1, Max_Year = 20, Research = nil
         },
     },
+    ["DASTA"] = {
+        ["PREYBIRD_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["ARC_170_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["RIHKXYRK_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["AGGRESSOR_ASSAULT_FIGHTER_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["STARVIPER_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["STARVIPER_II_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["N1_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["T_WING_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["CLOAKSHAPE_NEW_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["I_BEAM_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["DREXL_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["BTLA4_YWING_STARFIGHTER_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["TOSCAN_GUNSHIP_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["TOSCAN_INTERCEPTOR_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["UMBARAN_STARFIGHTER_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["IXIYEN_FIGHTER_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+        ["KIHRAXZ_SQUADRON"] = {Min_Year = 1, Max_Year = 30, Research = nil},
+   },
 }

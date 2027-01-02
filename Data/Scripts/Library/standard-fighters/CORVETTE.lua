@@ -76,7 +76,7 @@ return {
 			ZSINJ_REMNANTS = {"IMPERIAL_CR90", 1},
 			--Project Proteus
 			ANAXES = {"SKIRMISH_IPV1", 1},
-			ALLIED_TION = {"CRUSADER_GUNSHIP", 1},--Based on Dev Doc
+			ALLIED_TION = {"CUSTOMS_CORVETTE", 1},
 			BALMORRA = {"IMPERIAL_CR90", 1},
 			BATCH = {"SKIRMISH_IPV1", 1},																
 			BRANDEI = {"IMPERIAL_CR90", 1},

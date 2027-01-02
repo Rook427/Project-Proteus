@@ -143,7 +143,7 @@ return {
 					entry = proteustypes[group_name .. "_GARRISON"]
 				end
 				if string.find(entry[1], "GAMBLE_") then
-					local random_list = require("random-fighters/GAMBLE_ELITE_INTERCEPTOR")
+					local random_list = require("random-fighters/" .. entry[1])
 					if random_list[group_name] then
 						local gamble = {}
 						local year = GlobalValue.Get("GALACTIC_YEAR")

@@ -62,6 +62,7 @@ return {
 			DASTA = {"SKIPRAY_BOMBER_SQUADRON", false,
 					{"DastaFightersImperial", "SKIPRAY_BOMBER_SQUADRON", false},
 					{"DastaFightersRebel", "H_WING_SQUADRON", false}},
+			DASTA_GARRISON = {"GAMBLE_HEAVY_BOMBER", false},
 			ELROOD = {"TIE_HEAVY_BOMBER_SQUADRON", false},
 			GAROS = {"SKIPRAY_BOMBER_SQUADRON", false},
 			HAMMERS = {"TIE_HEAVY_BOMBER_SQUADRON", false},
@@ -136,7 +137,7 @@ return {
 					entry = proteustypes[group_name .. "_GARRISON"]
 				end
 				if string.find(entry[1], "GAMBLE_") then
-					local random_list = require("random-fighters/GAMBLE_HEAVY_BOMBER")
+					local random_list = require("random-fighters/" .. entry[1])
 					if random_list[group_name] then
 						local gamble = {}
 						local year = GlobalValue.Get("GALACTIC_YEAR")
