@@ -9038,6 +9038,9 @@
 		<Company_Units>AA12_IFV_TAN, AA12_IFV_TAN</Company_Units>
 	</GroundCompany>
 
+<!-- Republic Troop Transport -->
+
+
 	<!-- AT-ACT Addon -->
 	<GroundVehicle Name="AT_ACT_Walker">
 		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>
