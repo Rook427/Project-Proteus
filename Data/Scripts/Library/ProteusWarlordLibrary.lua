@@ -826,19 +826,19 @@ return {
 			HeroList = {"Kedler_Eleos", "Jedselk_Team", "Amara_Jedselk_Team", "Tyionsis_Cex_Team"},
 			UnlockList = {
 				-- Space	
-				"Customs_Corvette", "Consular_Refit", "Tartan_Patrol_Cruiser", "Galleon", "Carrack_Cruiser", "Ton_Falk_Escort_Carrier", "Strike_Interdictor",
-				"Imperial_DHC", "Proficient_Tender", "Broadside_Cruiser", "Victory_I_Fleet_Star_Destroyer", "Victory_II_Star_Destroyer",
+				"Customs_Corvette", "Consular_Refit", "Super_Transport_VI_Tender", "Carrack_Cruiser", "Marauder_Cruiser", "Strike_Interdictor",
+				"Imperial_DHC", "Proficient_Tender", "Broadside_Cruiser", "Heavy_Strike_Cruiser", "Victory_I_Fleet_Star_Destroyer", "Victory_II_Star_Destroyer",
 				"Imperial_I_Star_Destroyer", "Imperial_I_Star_Destroyer_Carrier", "Acclamator_Battleship",
 				"Sorannan_Star_Destroyer", "Bellator_Star_Dreadnought",
 				-- Ground
-				"Army_Special_Missions_Company", "Elite_Mercenary_Company", "64_Y_Swift_Repulsorlift_Sled_Company",
-				"Imperial_AT_PT_Company", "T2A_Company", "SD_6_Droid_Company_Generic",
+				"Army_Special_Missions_Company", "Elite_Mercenary_Company", "64_Y_Swift_Repulsorlift_Sled_Company", "SD_6_Droid_Company_Generic",
+				"Imperial_AT_PT_Company", "T2A_Company", 
 				"1H_Tank_Company", "Imperial_Dropship_Transport_Company", "Imperial_Light_Mobile_Artillery_Company", "Imperial_AT_AP_Walker_Company",
 				"Heavy_Recovery_Vehicle_Company", "A9_Floating_Fortress_Company", 
 				-- Structure
 				"Yutrane_Trackata_HQ", "CEC_HQ",
 				-- Research
-				"Sellasas_Loadout_Swap1",
+				"Sellasas_Loadout_Swap1", "Dummy_Research_Sellasas_Enhanced_Fighters"
 			},
 			LockList = {"SD_6_Droid_Company"},
 			FactionOverride = "Eriadu_Authority",

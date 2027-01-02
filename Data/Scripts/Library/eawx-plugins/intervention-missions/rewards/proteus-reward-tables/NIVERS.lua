@@ -288,7 +288,7 @@ return {
 	PDF = {
 		{
 			{"Light_Mercenary_Company", 5},
-			{"ZQ_Infantry_Support_Droid_Company", 5},
+			{"PDF_Tactical_Unit_Company", 5},
 			{"Imperial_AT_PT_Company", 5},
 			{"Super_Transport_VI_Missile", 10},			
 			{"Crusader_Gunship", 10},			
@@ -300,14 +300,14 @@ return {
 			{"MAL_Rocket_Vehicle_Company", 3},
 			{"DHC_Gunboat", 4},
 			{"Acclamator_I_Assault", 3},
-			{"Victory_II_Star_Destroyer", 2},
+			{"Bulwark_I", 2},
 		},
 		{
 			{"Elite_Mercenary_Company", 5},
 			{"Imperial_VAAT_Company", 2},
 			{"Canderous_Assault_Tank_Company", 2},
-			{"Bulwark_I", 2},
-			{"Corellian_Destroyer", 1},
+			{"Victory_II_Star_Destroyer", 2},
+			{"Aggressor_Star_Destroyer", 1},
 			{"Acclamator_Battleship", 1},
 		}
 	}
