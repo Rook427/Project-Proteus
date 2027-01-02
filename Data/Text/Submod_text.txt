@@ -123,8 +123,6 @@ TEXT_ETA2_MISSILE_SQUADRON2,Missile Eta-2 Actis Squadron x2
 TEXT_ETA2_SQUADRON,Eta-2 Actis Squadron
 TEXT_ETA2_SQUADRON_HALF,Eta-2 Actis Squadron 1/2
 TEXT_ETA2_SQUADRON2,Eta-2 Actis Squadron x2
-TEXT_EVENT_BATCH_INFANTRY_RESEARCH_CHOICE_BODY,Choose your infantry doctrine/alignment.
-TEXT_EVENT_BATCH_INFANTRY_RESEARCH_CHOICE_HEADER,Infantry Reform Program
 TEXT_EVENT_DASTA_FIGHTER_CHOICE_BODY,Procure starfighters from either Imperial or New Republic forces, fully changing your fighter roster.
 TEXT_EVENT_DASTA_FIGHTER_CHOICE_HEADER,Procure Starfighters
 TEXT_EVENT_DASTA_FIGHTER_CHOICE_IMPERIAL,Imperial Starfighters
@@ -140,8 +138,6 @@ TEXT_EVENT_NIVERS_BELLATOR_CHOICE_BODY,               Choose a design to acquire
 TEXT_EVENT_NIVERS_MANDATOR2_CHOICE_BODY,              Choose a design to acquire as successor to the failed Mandator-II Star Dreadnought.
 TEXT_EVENT_NIVERS_MANDATOR3_CHOICE_BODY,              Choose a design to acquire as successor to the failed Mandator-III Star Dreadnought.
 TEXT_EVENT_NIVERS_SSD_CHOICE_HEADER,              Star Dreadnought Choice
-TEXT_EVENT_RESEARCH_OPTION_ONE,Develop Naval Infantry Program
-TEXT_EVENT_RESEARCH_OPTION_TWO,Incorporate Imperial Army Veterans
 TEXT_EVENT_TOOLTIP_DASTA_FIGHTER_CHOICE_IMPERIAL,Offer the Imperial Remnant logistical and financial support in return for some of their best starfighter models. 
 TEXT_EVENT_TOOLTIP_DASTA_FIGHTER_CHOICE_REBEL,Offer the New Republic a trade agreement and diplomatic recognition in exchange for some of their modern starfighter models.
 TEXT_EVENT_TOOLTIP_KUAT_BC_CHOICE_COMMS_BC,Choose the Communications Battlecruiser. (Locks Praetor II, Praetor II Carrier, Sorannan Star Destroyer)
@@ -872,7 +868,6 @@ TEXT_TOOLTIP_ATPT_SNIPER,Also known as the AT-PT Sniper, the AT-PT/A is an obscu
 TEXT_TOOLTIP_ATPT_SNIPER_COMPANY,Company: 6x AT-PT/A Walker
 TEXT_TOOLTIP_ATPT_SNIPER_WEAP1,1x Very Light AV Blaster Cannon: 4 / 1.0s / 320m
 TEXT_TOOLTIP_ATTE_CANNONEER,--TODO--
-TEXT_TOOLTIP_ATTE_CANNONEER_COMPANY,Company: 1x Cannoneer AT-TE Walker
 TEXT_TOOLTIP_ATTE_CANNONEER_WEAP1,--TODO--
 TEXT_TOOLTIP_ATTE_CANNONEER_WEAP2,--TODO--
 TEXT_TOOLTIP_ATTE_SUPPORT,
@@ -1150,7 +1145,7 @@ TEXT_TOOLTIP_CR90B_MOVE,Speed: 6.0 | Accel: 0.06 | Turn: 0.8
 TEXT_TOOLTIP_CR90B_SHIELD,Shields: 720 / [14.4/R] (Corvette)
 TEXT_TOOLTIP_CR90B_WEAP1,6x Light Dual Turbolasers: 1 / 5.0s / 5.0km
 TEXT_TOOLTIP_CR90B_WEAP2,2x Light Ion Cannons: 1 / 5.0s / 5.0km
-TEXT_TOOLTIP_CRUEYA_VANDRON,Lord Crueya Vandron was a trusted advisor to Emperor Palpatine and one of the principal architects of the New Order. A staunch Imperial ideologue, Vandron played an instrumental role in the formation and funding of COMPNOR and the Imperial Security Bureau, wielding considerable political and economic influence in the pursuit of Imperial supremacy.
+TEXT_TOOLTIP_CRUEYA_VANDRON,TODO
 TEXT_TOOLTIP_CRUSADER_GUNBOAT,A Crusader Corvette outfitted with turbolasers in place of the more common armament of laser cannons. While highly effective against smaller warships, it is much more vulnerable to enemy fighters and other small attack craft than the default configuration.
 TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP1,3x Light Dual Turbolasers: 1 / 5.0s / 5.0km
 TEXT_TOOLTIP_CRUSADER_GUNBOAT_WEAP2,4x Light Turbolasers: 2 / 4.0s / 5.0km
@@ -1252,7 +1247,7 @@ TEXT_TOOLTIP_EG_STORMTROOPER_COMPANY_WEAP3,8x Heavy AV Missile Launcher: 1 / 9.0
 TEXT_TOOLTIP_EG_STORMTROOPER_COMPANY_WEAP4,4x Proton Grenade Launcher (AV): 1 / 10.0s / 240m
 TEXT_TOOLTIP_EG_STORMTROOPER_COMPANY_WEAP4A,4x Concussion Grenade Launcher (AI): 1 / 10.0s / 240m
 TEXT_TOOLTIP_EG_STORMTROOPER_COMPANY_WEAP5,20x Thermal Grenade: 1 / 15.0s / 200m
-TEXT_TOOLTIP_ELEIAN,One of the chief designers of Project Proteus, Eleian spearheaded a number of initiatives, such as the custom mission rewards, the Instant Action updates and the recruitment of new designers. Despite being cantankerous and often just acting as a code janitor, he is indisputably one of the innermost circle members of Project Proteus, with a broad portfolio and a seething hatred for roster-hoarders, Canonslop and Fractalslop. Also the resident AT-TE variant enjoyer.
+TEXT_TOOLTIP_ELEIAN,TODO
 TEXT_TOOLTIP_ELITES,A cabal of rich former members of the Imperial elite who resented the New Republic and supported the Empire Reborn insurgency with money and ships, as well as engaging in slave trade and child trafficking to facilitate their dealings and Lord Hethrir's goals. The most prominent members of the group were Lord Brashaa, Lord Cnorec, Lady Ucce and Lord Qaqquqqu, though their network reached far and wide and included traitors within the New Republic and contacts with other warlords. 
 TEXT_TOOLTIP_ESCORT_COLLIN_PRAJI,2x Stormtrooper Fireteam
 TEXT_TOOLTIP_ESCORT_GURNST1,1x Elite Mercenary Platoon
@@ -1678,7 +1673,7 @@ TEXT_TOOLTIP_MERILI,A Witch of Dathomir who was inducted into the Prophets of th
 TEXT_TOOLTIP_MERILI_HEALTH,Health: 180 [2%/5s] (Hero)
 TEXT_TOOLTIP_MERILI_MOVE,Speed: 1.45
 TEXT_TOOLTIP_MERILI_WEAP1,1x Electroblade: 1 / 0.2s / 1m
-TEXT_TOOLTIP_MICHAEL,A former Jedi Knight turned Dark Jedi High Lord, Michael was a prominent Jedi Knight during the Old Republic. When Order 66 happened he was captured and became an Inquisitor, however his ruthless nature and his tactical strategic thinking allowed him to move beyond Inquisitor. He became a High Lord of the Dark Jedi under the service of the emperor. When Emperor Palpatine later died at Endor he saw an opportunity to go warlord and make his own kingdom, or should he feel any group is worthy of the throne, he will join them to seize it.
+TEXT_TOOLTIP_MICHAEL,TODO
 TEXT_TOOLTIP_MICHAEL_UPGRADE,Upgrade: Executor
 TEXT_TOOLTIP_MILITARY_SOLDIER_MEDIC_SQUAD_WEAP1,10 Blaster Rifle: 1 / 1.0s / 240m
 TEXT_TOOLTIP_MINI_CARRACK,A heavily modified Carrack Cruiser which reduced the vessel to less than half its length. This model was used as a landing barge or a shuttle for officers entering hostile space, but could also be utilized as a screening ship. This unit is best used against enemy fighters.
@@ -1850,8 +1845,6 @@ TEXT_TOOLTIP_RELGIMAT_RESEARCH,Upgrade the motor pool to include more modern AT 
 TEXT_TOOLTIP_REPUBLIC_SD_R,A next-generation Star Destroyer design developed by Walex Blissex while in Alliance service. Smaller and more efficient than an Imperial-class due to having less complement and consumables space, while having comparable firepower. While the design carries unmistakable Mon Calamari influences, it is also an evolution of Rendili's Victory-class designs and was intended to be manufactured by RSD, though official production for the New Republic would not happen for years after the Battle of Endor. Blissex was eventually persuaded to give his design to RSD to get started on, even while the planet was still under Imperial occupation.
 TEXT_TOOLTIP_REPUBLIC_TIE,The first general production model in a famous line of fighters with roots in the Sienar Advanced Project Vessel. It was created to fill space aboard older warships but was pressed into greater service due to efficiency compared to more expensive Kuati interceptors. It is sturdier than its successor designs but less maneuverable.
 TEXT_TOOLTIP_REPUBLIC_Z95,A variant of the popular Z-95 Headhunter, the clone Z-95 starfighter boasted speed and maneuverability on account of its sleek design. It was equipped with recessed torpedo launchers and a pair of wingtip laser cannons, and its shielding allowed it to endure much damage, though it lacked a hyperdrive.
-TEXT_TOOLTIP_RESEARCH_BATCH_INFANTRY_ARMY,Locks Navy Troopers, unlocks Army Special Missions Troopers and Army Commandos, improves Military Field Base from Navy Troopers/Naval Commandos to Army Troopers, improves Support Field Base from Navy Troopers Fireteam/Medic Squads to Army Trooper Fireteam/Medic Squads, unlocks Guerrilla Field Base of Army Commandos
-TEXT_TOOLTIP_RESEARCH_BATCH_INFANTRY_NAVY,Locks Navy Troopers, unlocks Naval Commandos and Fleet Commandos, improves Military Field Base from Navy Troopers/Naval Commandos to full Naval Commandos, improves Support Field Base from Navy Troopers Fireteam/Medic Squads to Naval Commandos Fireteam/Medic Squads, unlocks Guerrilla Base of Fleet Commandos
 TEXT_TOOLTIP_RESPAWN_ROGRISS,Tactical Retreat: Respawns in an ISD-I if defeated
 TEXT_TOOLTIP_ROEK,Roek was an officer in the Starfleet of the Galactic Empire. after the Battle of Endor, Admiral Roek and his fleet were recalled to the Core Worlds to defend the Corellian system from the New Republic. Roek replaced Admiral Jaeffis who was previously responsible for the defense of the Corellian shipyards with his fleet of 25 Star Destroyers, and partook in the Empire's withdraw from the system. Roek's fleet eventually passed into the hands of Grand Admiral Grunger.
 TEXT_TOOLTIP_ROGRISS_UPGRADE2,Upgrade: Praetor (Requires Kuat and Kuat Minor Warlord)
@@ -2162,8 +2155,8 @@ TEXT_TOOLTIP_V_WING_ESK,V-Wing variant equipped with ion cannons to operate as a
 TEXT_TOOLTIP_V_WING_MISSILE,A modified version of the V-Wing championed by starfighter tacticians such as Adar Tallon featuring external missile hardpoints that provide a stronger alpha-strike capability without compromising the interceptor's performance. Saw limited use in the Clone Wars and beyond as the V-Wing was phased out of mainline service, but fighters in this configuration are still dangerous enemies to more modern fighters.
 TEXT_TOOLTIP_VALOR_HULL,Hull: 9500 (Capital)
 TEXT_TOOLTIP_VALOR_MOVE,Speed: 2.1 | Accel: 0.2 | Turn: 0.35
-TEXT_TOOLTIP_VALOR_SHIELD,Shield: 8500 (21.25/R) 
 TEXT_TOOLTIP_VALOR_SHIELD,8500 (21.25/r) 
+TEXT_TOOLTIP_VALOR_SHIELD,Shield: 8500 (21.25/R) 
 TEXT_TOOLTIP_VALOR_SQUADRON,Fighters: 4 / 12 | Bombers: 3 / 9
 TEXT_TOOLTIP_VALOR_WEAP1,4x Dual Heavy Turbolaser: 2 / 3.33s / 7.2km
 TEXT_TOOLTIP_VALOR_WEAP2,1x Dual Heavy  Turbolaser: 2 / 5.0s / 7.2km
@@ -2677,3 +2670,9 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
+TEXT_TOOLTIP_AA12_IFV,A heavily armed infantry fighting vehicle produced by TaggeCo for the military market. While not as prominent as competing designs, it saw usage among all factions of the Galactic Civil War, though it would never fully supplant the many conversions of civilian trucks also offered by TaggeCo and its subsidiaries. Most notable for its usage by Alliance forces on Barkesh and the Jade Moon of Loronar. Can provide fire support against vehicular threats to the infantry it carries.
+TEXT_TOOLTIP_AA12_IFV_HEALTH,Health: 350 (Medium Vehicle)
+TEXT_TOOLTIP_AA12_IFV_MOVE,Speed: 2.5 | Turn: 1.0
+TEXT_TOOLTIP_AA12_IFV_WEAP1,1x Heavy AI Blaster Cannon: 6 / 2.0s / 400m
+TEXT_TOOLTIP_AA12_IFV_WEAP2,1x Light AV Blaster Cannon: 2 / 2.0s / 320m
+TEXT_TOOLTIP_ATTE_CANNONEER_COMPANY,Company: 1x Cannoneer AT-TE Walker
