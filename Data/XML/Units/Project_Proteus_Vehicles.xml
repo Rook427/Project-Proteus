@@ -8700,14 +8700,16 @@
 		TEXT_TOOLTIP_AA12_IFV_MOVE
 		TEXT_TOOLTIP_AA12_IFV_WEAP1
 		TEXT_TOOLTIP_AA12_IFV_WEAP2
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_BONUS_AA_ACCURACY
 		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
 		TEXT_TOOLTIP_CAPABILITY_SUPER_TRANSPORT
 		</Encyclopedia_Text>
-		<Icon_Name>i_button_aa5_truck.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_RCV_WHITE.tga</Icon_Name>
 
-		<Land_Model_Name>a-a5_speeder_truck.alo</Land_Model_Name>
+		<Land_Model_Name>RV_RCV_White.alo</Land_Model_Name>
 		<No_Colorization_Color/>
-		<Scale_Factor>0.81</Scale_Factor>
+		<Scale_Factor>4</Scale_Factor>
 		<Select_Box_Scale>60</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Size_Value>100</Size_Value>
@@ -8747,13 +8749,13 @@
 		<Behavior> SELECTABLE </Behavior>
 		<LandBehavior>ABILITY_COUNTDOWN, WALK_LOCOMOTOR, IDLE, HUNT, TARGETING, POWERED, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI,	SURFACE_FX, AFFECTED_BY_SHIELD, STUNNABLE, WIND_DISTURBANCE, DAMAGE_TRACKING, GARRISON_VEHICLE, WEAPON,	TURRET</LandBehavior>
 
-		<HardPoints>MUZZLEA_00, MUZZLEA_01</HardPoints>
+		<HardPoints>HP_RCV_BIGLASER, HP_RCV_SMALLLASER</HardPoints>
 
 		<Lua_Script/>
 
 		<Garrison_Category> Infantry, InfantryHero, Vehicle, VehicleHero </Garrison_Category>
-		<Num_Garrison_Slots>8</Num_Garrison_Slots>
-		<Garrison_Bone_Names>CRUSHER</Garrison_Bone_Names>
+		<Num_Garrison_Slots>6</Num_Garrison_Slots>
+		<Garrison_Bone_Names>HP_DISEMBARK</Garrison_Bone_Names>
 		<Garrison_Exit_Dist>0</Garrison_Exit_Dist>
 		<Garrison_Enter_Dist>0</Garrison_Enter_Dist>
 		<Garrison_Radius>20</Garrison_Radius>
@@ -8885,6 +8887,160 @@
 		</Unit_Abilities_Data>
 	</GroundVehicle>
 	
+		<GroundCompany Name="AA12_IFV_Company">
+		<Text_ID>TEXT_UNIT_AA12_IFV_COMPANY</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_MEDIUM_VEHICLE</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_AA12_IFV
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_AA12_IFV_COMPANY
+		TEXT_TOOLTIP_AA12_IFV_HEALTH
+		TEXT_TOOLTIP_AA12_IFV_MOVE
+		TEXT_TOOLTIP_AA12_IFV_WEAP1
+		TEXT_TOOLTIP_AA12_IFV_WEAP2
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_BONUS_AA_ACCURACY
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_SUPER_TRANSPORT
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RCV_WHITE.tga</Icon_Name>
+
+		<Damage>40</Damage>
+
+		<Ship_Class>tank</Ship_Class>
+		<Formation_Priority>3</Formation_Priority>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Is_Escort>yes</Is_Escort>
+
+		<GUI_Row> 1 </GUI_Row>
+		<Build_Cost_Credits>700</Build_Cost_Credits>
+		<Build_Time_Seconds>20</Build_Time_Seconds>
+		<Slice_Cost_Credits/>
+		<Required_Special_Structures> I_Ground_Heavy_Vehicle_Factory </Required_Special_Structures>
+		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Score_Cost_Credits>500</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
+
+		<Create_Team_Type/>
+		<Max_Squad_Size> 1 </Max_Squad_Size>
+		<Company_Transport_Unit>Imperial_Landing_Craft_Light_Vehicles</Company_Transport_Unit>
+
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Vehicle_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Pirate_Skiff</SFXEvent_Build_Complete>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Pirate_Skiff</SFXEvent_Fleet_Move>
+
+		<Required_Star_Base_Level>0</Required_Star_Base_Level>
+		<Company_Units>AA12_IFV, AA12_IFV</Company_Units>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
+		<Tactical_Build_Cost_Multiplayer>51180</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>45</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites>Ground_Level_Two_Tech_Upgrade</Tactical_Build_Prerequisites>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
+		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->
+	</GroundCompany>
+
+	<!-- Tan RCV for source material accuracy and non-Imperial instances -->
+
+		<GroundVehicle Name="AA12_IFV_TAN">
+		<Variant_Of_Existing_Type> AA12_IFV </Variant_Of_Existing_Type>
+
+		<Icon_Name>I_BUTTON_RCV.tga</Icon_Name>
+
+		<Land_Model_Name>RV_RCV_Vomit.ALO</Land_Model_Name>
+		<AI_Combat_Power>150.93</AI_Combat_Power>
+		<Affiliation>Imperial_Proteus</Affiliation>
+	</GroundVehicle>
+
+		<GroundVehicle Name="AA12_IFV_TAN_Captured">
+		<Variant_Of_Existing_Type>AA12_IFV_TAN</Variant_Of_Existing_Type>
+		
+		<Affiliation>Independent_Forces</Affiliation> <!-- Stop AI enumerating -->
+
+		<LandBehavior>
+			ABILITY_COUNTDOWN,
+			WALK_LOCOMOTOR,
+			IDLE,
+			HUNT,
+			TARGETING,
+			POWERED,
+			REVEAL,
+			HIDE_WHEN_FOGGED,
+			UNIT_AI,
+			SURFACE_FX,
+			AFFECTED_BY_SHIELD,
+			STUNNABLE,
+			WIND_DISTURBANCE,
+			DAMAGE_TRACKING,
+			WEAPON,
+			TURRET,
+		</LandBehavior>
+		<Num_Garrison_Slots>0</Num_Garrison_Slots>
+
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>EJECT_VEHICLE_THIEF</Type>
+				<Recharge_Seconds>10</Recharge_Seconds> <!-- time that the user can't eject thief, kicks in right away -->
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</GroundVehicle>
+
+		<GroundCompany Name="AA12_IFV_Tan_Company">
+		<Variant_Of_Existing_Type>AA12_IFV_COMPANY</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_AA12_IFV_COMPANY</Text_ID>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_MEDIUM_VEHICLE</Encyclopedia_Unit_Class>
+		<Encyclopedia_Text>
+		TEXT_TOOLTIP_AA12_IFV
+		TEXT_TOOLTIP_SEPARATOR_STAT_BLOCK
+		TEXT_TOOLTIP_AA12_IFV_COMPANY
+		TEXT_TOOLTIP_AA12_IFV_HEALTH
+		TEXT_TOOLTIP_AA12_IFV_MOVE
+		TEXT_TOOLTIP_AA12_IFV_WEAP1
+		TEXT_TOOLTIP_AA12_IFV_WEAP2
+		TEXT_TOOLTIP_SEPARATOR_BONUS_BLOCK
+		TEXT_TOOLTIP_BONUS_AA_ACCURACY
+		TEXT_TOOLTIP_SEPARATOR_CAPABILITIES_BLOCK
+		TEXT_TOOLTIP_CAPABILITY_SUPER_TRANSPORT
+		</Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_RCV.tga</Icon_Name>
+
+		<Required_Special_Structures>I_Ground_Heavy_Vehicle_Factory</Required_Special_Structures>		
+		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
+		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
+		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Tactical_Build_Cost_Multiplayer>1000</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Time_Seconds>15</Tactical_Build_Time_Seconds>
+		<Tactical_Build_Prerequisites/>
+		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
+		<Piracy_Value_Credits>50</Piracy_Value_Credits>
+		<Score_Cost_Credits>500</Score_Cost_Credits>
+		<Population_Value>1</Population_Value>
+
+		<Tech_Level>0</Tech_Level>
+		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
+
+		<Affiliation>Imperial_Proteus</Affiliation>
+
+		<Company_Units>AA12_IFV_TAN, AA12_IFV_TAN</Company_Units>
+	</GroundCompany>
+
+<!-- Republic Troop Transport -->
+
+
 	<!-- AT-ACT Addon -->
 	<GroundVehicle Name="AT_ACT_Walker">
 		<Text_ID>TEXT_UNIT_AT_ACT_WALKER</Text_ID>

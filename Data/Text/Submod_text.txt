@@ -2670,5 +2670,9 @@ Z_TEXT_UNIT_GORATH_RESEARCH,Reverse-engineer the Gorath Strike Cruiser
 Z_TEXT_UNIT_MISSILE_BOAT_RESEARCH,Reverse-engineer the Missile Boat
 Z_TEXT_UNIT_MTC_RESEARCH,Reverse-engineer the Modular Taskforce Cruiser
 Z_TEXT_UNIT_SCIMITAR_RESEARCH,Reverse-engineer the Scimitar Assault Bomber
-
+TEXT_TOOLTIP_AA12_IFV,A heavily armed infantry fighting vehicle produced by TaggeCo for the military market. While not as prominent as competing designs, it saw usage among all factions of the Galactic Civil War, though it would never fully supplant the many conversions of civilian trucks also offered by TaggeCo and its subsidiaries. Most notable for its usage by Alliance forces on Barkesh and the Jade Moon of Loronar. Can provide fire support against vehicular threats to the infantry it carries.
+TEXT_TOOLTIP_AA12_IFV_HEALTH,Health: 350 (Medium Vehicle)
+TEXT_TOOLTIP_AA12_IFV_MOVE,Speed: 2.5 | Turn: 1.0
+TEXT_TOOLTIP_AA12_IFV_WEAP1,1x Heavy AI Blaster Cannon: 6 / 2.0s / 400m
+TEXT_TOOLTIP_AA12_IFV_WEAP2,1x Light AV Blaster Cannon: 2 / 2.0s / 320m
 TEXT_TOOLTIP_ATTE_CANNONEER_COMPANY,Company: 1x Cannoneer AT-TE Walker
